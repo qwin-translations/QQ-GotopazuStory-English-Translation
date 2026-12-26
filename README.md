@@ -12,13 +12,16 @@ This project is independent of MAGES., G Holdings, enish, Kodansha, Negi Haruba,
 
 ## Screenshots
 
-<!-- Add Japanese and English screenshots here before publishing.
 | Japanese | English |
 | --- | --- |
-| ![Japanese dialogue](images/jp-01.png) | ![English dialogue](images/en-01.png) |
-| ![Japanese menu](images/jp-02.png) | ![English menu](images/en-02.png) |
-| ![Japanese card screen](images/jp-03.png) | ![English card screen](images/en-03.png) |
--->
+| ![1](images/1-title-jp.png) | ![1](images/1-title-en.png) |
+| ![2](images/2-title-jp.png) | ![2](images/2-title-en.png) |
+| ![3](images/3-ingame-jp.png) | ![3](images/3-ingame-en.png) |
+| ![4](images/4-gacha-jp.png) | ![4](images/4-gacha-en.png) |
+| ![5](images/5-card-jp.png) | ![5](images/5-card-en.png) |
+| ![6](images/6-ch-jp.png) | ![6](images/6-ch-en.png) |
+
+
 
 ## How it was translated
 
